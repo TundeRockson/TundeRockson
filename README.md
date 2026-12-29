@@ -1,10 +1,10 @@
 # Hi, I'm Tunde
 
-I'm a data analyst/analytics engineer in Tampa. I turn raw data from the systems an organization runs on into clean, tested models, define the metrics people rely on, and build the dashboards and tools they use to make decisions. Most of that work happens in dbt and SQL on PostgreSQL.
+I'm a data analyst/analytics engineer in Tampa. Most of my work is in dbt and SQL on PostgreSQL: modeling data from the systems an organization runs on, testing it, defining the metrics people report on, and building the dashboards they use.
 
-This is where I keep my work. The projects here are based on problems I've solved on the job, anonymized and rebuilt from scratch on synthetic data, so the code, the tests and the results are all open to read and run. Each one has a README that explains the problem, the approach and the tools, and most have a live dashboard.
+This is where I keep my work. The projects run on synthetic data, so the code, tests and results are all open to read and run. Each README covers the problem, how I approached it and the tools involved, and most of the projects have a live dashboard.
 
-You'll find data modeling and testing in dbt, statistical models fitted and validated in SQL, data migrations and reconciliation, pacing and forecasting, web analytics, semantic layers, and the dashboards that sit on top of them. Earlier data science work from university is here too.
+In here you'll find data modeling and testing in dbt, statistical models fitted and checked in SQL, a CRM migration with a full reconciliation, event pacing and forecasting, web analytics with a semantic layer, and the dashboards on top of all of it. My data science work from university is here too.
 
 **Tools I work with:** dbt, SQL, PostgreSQL, DuckDB, MetricFlow, Python (pandas, NumPy, scikit-learn, statsmodels), Vega-Lite, Fivetran, Airflow, Omni, Looker, Tableau, Power BI, Git, GitHub Actions
 
