@@ -1,6 +1,6 @@
 # Hi, I'm Tunde
 
-I'm an  data ananlyst/analytics engineer based in Tampa, building the data foundations organizations use to make decisions. Most of my work lives in dbt and SQL on PostgreSQL: modeling raw sources into clean, tested marts, defining metrics in a semantic layer, and delivering dashboards and self-serve tools people can trust.
+I'm a data ananlyst/analytics engineer based in Tampa, building the data foundations organizations use to make decisions. Most of my work lives in dbt and SQL on PostgreSQL: modeling raw sources into clean, tested marts, defining metrics in a semantic layer, and delivering dashboards and self-serve tools people can trust.
 
 At work I built and maintain most of a roughly 540-model dbt project drawing on nine source systems. Highlights include merging records across two CRM systems during a migration, and a membership renewal model that is fitted, versioned, and backtested entirely in SQL, matching scikit-learn's results.
 
