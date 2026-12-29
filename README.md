@@ -1,11 +1,11 @@
 # Hi, I'm Tunde
 
-I'm a data analyst/analytics engineer based in Tampa, building the data foundations organizations use to make decisions. Most of my work lives in dbt and SQL on PostgreSQL: modeling raw sources into clean, tested marts, defining metrics in a semantic layer, and delivering dashboards and self-serve tools people can trust.
+I'm an analytics engineer in Tampa. I turn raw data from the systems an organization runs on into clean, tested models, define the metrics people rely on, and build the dashboards and tools they use to make decisions. Most of that work happens in dbt and SQL on PostgreSQL.
 
-At work I built and maintain most of a roughly 540-model dbt project drawing on nine source systems. Highlights include merging records across two CRM systems during a migration, and a membership renewal model that is fitted, versioned, and backtested entirely in SQL, matching scikit-learn's results.
+This is where I keep my work. The projects here are based on problems I've solved on the job, anonymized and rebuilt from scratch on synthetic data, so the code, the tests and the results are all open to read and run. Each one has a README that explains the problem, the approach and the tools, and most have a live dashboard.
 
-**Tools I work with:** dbt, SQL, PostgreSQL, Python (pandas, scikit-learn, statsmodels), Fivetran, Airflow, Omni, Looker, Tableau, Power BI, Git
+You'll find data modeling and testing in dbt, statistical models fitted and validated in SQL, data migrations and reconciliation, pacing and forecasting, web analytics, semantic layers, and the dashboards that sit on top of them. Earlier data science work from university is here too.
 
-**What's coming here:** I'm rebuilding versions of my professional work on public and synthetic data, starting with the retention suite and its in-SQL renewal model. Earlier data science projects live in [My-Portfolio](https://github.com/TundeRockson/My-Portfolio).
+**Tools I work with:** dbt, SQL, PostgreSQL, DuckDB, MetricFlow, Python (pandas, NumPy, scikit-learn, statsmodels), Vega-Lite, Fivetran, Airflow, Omni, Looker, Tableau, Power BI, Git, GitHub Actions
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/akintunderockson/).
+**More:** [my site](https://tunderockson.github.io/) · [LinkedIn](https://www.linkedin.com/in/akintunderockson/) · [Peripheral Football](http://www.peripheralfootball.com/), my football analytics blog
