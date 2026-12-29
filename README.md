@@ -1,6 +1,6 @@
 # Hi, I'm Tunde
 
-I'm an analytics engineer in Tampa. I turn raw data from the systems an organization runs on into clean, tested models, define the metrics people rely on, and build the dashboards and tools they use to make decisions. Most of that work happens in dbt and SQL on PostgreSQL.
+I'm a data analyst/analytics engineer in Tampa. I turn raw data from the systems an organization runs on into clean, tested models, define the metrics people rely on, and build the dashboards and tools they use to make decisions. Most of that work happens in dbt and SQL on PostgreSQL.
 
 This is where I keep my work. The projects here are based on problems I've solved on the job, anonymized and rebuilt from scratch on synthetic data, so the code, the tests and the results are all open to read and run. Each one has a README that explains the problem, the approach and the tools, and most have a live dashboard.
 
