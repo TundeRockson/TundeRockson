@@ -8,4 +8,4 @@ In here you'll find data modeling and testing in dbt, statistical models fitted 
 
 **Tools I work with:** dbt, SQL, PostgreSQL, DuckDB, MetricFlow, Python (pandas, NumPy, scikit-learn, statsmodels), Vega-Lite, Fivetran, Airflow, Omni, Looker, Tableau, Power BI, Git, GitHub Actions
 
-**More:** [my site](https://tunderockson.github.io/) · [LinkedIn](https://www.linkedin.com/in/akintunderockson/) · [Peripheral Football](http://www.peripheralfootball.com/), my football analytics blog
+**More:** [my site](https://tunderockson.com/) · [LinkedIn](https://www.linkedin.com/in/akintunderockson/) · [Peripheral Football](http://www.peripheralfootball.com/), my football analytics blog
